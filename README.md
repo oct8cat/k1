@@ -43,9 +43,10 @@ k1/
     hardware/
       relay-hk19f.md       # паспорт реле и методика проверки
     learning/
-      README.md            # мини-курс: 10 тем
+      README.md            # мини-курс: 13 тем + задачник
       cheatsheet.md        # формулы, таблицы, pinout
-      01-...md ... 10-...md
+      01-...md ... 13-...md
+      boolean-exercises.md # задачник с ответами
 ```
 
 ## Правила работы

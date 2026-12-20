@@ -2,7 +2,7 @@
 
 - **Статус:** Предложено
 - **Дата:** 2026-12-19
-- **Связанные документы:** [docs/learning/08-half-and-full-adder.md](../docs/learning/08-half-and-full-adder.md), [docs/learning/10-from-alu-to-computer.md](../docs/learning/10-from-alu-to-computer.md)
+- **Связанные документы:** [docs/learning/11-half-and-full-adder.md](../docs/learning/11-half-and-full-adder.md), [docs/learning/13-from-alu-to-computer.md](../docs/learning/13-from-alu-to-computer.md)
 
 ## Контекст
 
