@@ -47,6 +47,15 @@ k1/
       cheatsheet.md        # формулы, таблицы, pinout
       01-...md ... 13-...md
       boolean-exercises.md # задачник с ответами
+  sims/
+    README.md              # Falstad: правила, импорт, соглашения
+    falstad/
+      README.md            # описание схем и заданий
+      01-led-1k.txt
+      02-parallel-720.txt
+      03-flyback-with-diode.txt
+      04-flyback-no-diode.txt
+      05-npn-coil-driver.txt
 ```
 
 ## Правила работы
